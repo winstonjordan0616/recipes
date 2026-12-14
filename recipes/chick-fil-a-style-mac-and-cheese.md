@@ -1,37 +1,37 @@
 # Chick-fil-A-Style Mac & Cheese
 
-**Status:** Saved extra-saucy version  
-**Primary ingredient:** Dry elbow macaroni = 454 g = 100%
+**Status:** Authoritative version (copycat recipe, not the official one)  
+**Yield:** 10 side servings · Prep 15 min · Bake 15 min  
+**Primary ingredient:** Dry elbow macaroni = 450 g = 100%
 
 | Ingredient | Grams | Imperial | % of primary |
 |---|---:|---:|---:|
-| Elbow macaroni, dry | 454 g | 1 lb | 100.00% |
-| Milk | 432 g | 15.2 oz | 95.15% |
-| Butter | 68 g | 2.40 oz | 14.98% |
-| American cheese | 168 g | 5.93 oz | 37.00% |
-| Cheddar | 204 g | 7.20 oz | 44.93% |
-| MontAmoré cheese | 102 g | 3.60 oz | 22.47% |
-| Parmesan | 54 g | 1.90 oz | 11.89% |
-| Romano | 36 g | 1.27 oz | 7.93% |
-| Asiago | 36 g | 1.27 oz | 7.93% |
-| Cornstarch | 7 g | 0.247 oz | 1.54% |
-| Salt | 5–7 g | 0.176 oz–0.247 oz | 1.10–1.54% |
-| Sugar | 4 g | 0.141 oz | 0.88% |
-| Cheddar, topping | 60 g | 2.12 oz | 13.22% |
-| Monterey Jack, topping | 60 g | 2.12 oz | 13.22% |
+| Elbow macaroni, dry | 450 g | 15.9 oz (16 oz) | 100.00% |
+| Unsalted butter | 55 g | 1.94 oz (4 tbsp / 1/2 stick) | 12.22% |
+| All-purpose flour | 30 g | 1.06 oz (1/4 cup) | 6.67% |
+| Whole milk | 720 g | 1 lb 9.4 oz (3 cups) | 160.00% |
+| Half-and-half | 240 g | 8.47 oz (1 cup) | 53.33% |
+| American cheese (deli block), torn | 170 g | 6.0 oz | 37.78% |
+| Sharp cheddar, shredded | 169 g | 6.0 oz | 37.56% |
+| MontAmoré cheddar, shredded | 56 g | 2.0 oz | 12.44% |
+| Cream cheese, softened and cubed | 113 g | 4.0 oz (half an 8 oz box) | 25.11% |
+| Parmesan, finely grated | 40 g | 1.41 oz (about 1/2 cup) | 8.89% |
+| Pecorino Romano, finely grated | 30 g | 1.06 oz (about 1/4 cup) | 6.67% |
+| Fine salt | 6 g | 0.212 oz (1 tsp) | 1.33% |
+| Dry mustard powder | 3 g | 0.106 oz (1 tsp) | 0.67% |
+| Black pepper | 1 g | 0.035 oz (1/2 tsp) | 0.22% |
+| Sharp cheddar, shredded, topping | 115 g | 4.06 oz | 25.56% |
 
 ### Method
-1. Cook the pasta **1–2 minutes past al dente**.
-2. Gently heat the milk, butter, and American cheese until smooth.
-3. Toss the remaining sauce cheeses with the cornstarch.
-4. Keep heat low and add the cheeses gradually, stirring until smooth; do not boil.
-5. Season with salt and sugar.
-6. Combine with the pasta.
-7. Transfer to a baking dish, top with cheddar and Monterey Jack.
-8. Bake at **375°F (191°C) for 10–15 minutes**.
-9. Broil **2–4 minutes** to brown the top.
+1. Heat the oven to **400°F (200°C)**. Butter a **9×13-inch (23×33 cm)** baking dish.
+2. Boil the macaroni in well-salted water for **8 minutes**, then drain.
+3. Melt the butter over medium heat. Whisk in the flour and cook **1 minute** without browning.
+4. Slowly whisk in the milk and half-and-half. Simmer gently, stirring, about **6 minutes**, until the sauce lightly coats a spoon.
+5. Take the pot off the heat. Stir in the American cheese, sharp cheddar, MontAmoré, cream cheese, Parmesan, Romano, salt, mustard and pepper until smooth.
+6. Fold in the pasta, pour into the dish and scatter the topping cheddar over the top.
+7. Bake **10 minutes**, then broil **2–3 minutes** until browned in spots. Watch it closely under the broiler.
+8. Rest a few minutes before serving.
 
-### Saved substitutions
-- If Asiago and Romano are both unavailable: replace their combined **72 g** with **72 g Parmesan**, making **126 g Parmesan total**.
-- Alternate replacement for that missing 72 g: **54 g Parmesan + 18 g sharp cheddar**.
-- Earlier MontAmoré substitute: **60 g sharp white cheddar + 25 g Parmesan**.
+### Tips
+- Shred block cheese yourself; pre-shredded cheese can make the sauce grainy.
+- The sauce should look loose before baking, since it thickens in the oven.
