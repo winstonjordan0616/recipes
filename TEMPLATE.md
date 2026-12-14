@@ -1,22 +1,18 @@
 # Recipe Name
 
-Serves: 4
+**Status:** Tested / Saved / Reference  
+**Yield:** About 4 servings  
+**Primary ingredient:** Flour = 500 g = 100%
 
-## Ingredients
+| Ingredient | Grams | Imperial | % of primary |
+|---|---:|---:|---:|
+| Flour | 500 g | 1 lb 1.6 oz | 100.00% |
+| Water | 350 g | 12.3 oz | 70.00% |
+| Salt | 10 g | 0.353 oz | 2.00% |
 
-Percentages are by weight, relative to the primary ingredient (usually flour).
-
-| Ingredient | Grams | Imperial | % |
-|---|---|---|---|
-| Bread flour | 500 g | 4 cups | 100% |
-| Water | 350 g | 1 1/2 cups | 70% |
-| Salt | 10 g | 1 3/4 tsp | 2% |
-
-## Steps
-
+### Method
 1. First step.
 2. Second step.
 
-## Notes
-
+### Notes
 - Anything worth remembering for next time.
