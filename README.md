@@ -19,6 +19,7 @@ Copy [`TEMPLATE.md`](./TEMPLATE.md) to add one.
 - [Boujee Kraft-Style Mac & Cheese](recipes/boujee-kraft-style-mac-and-cheese.md)
 - [Buttermilk Waffles](recipes/buttermilk-waffles.md)
 - [Cajun Fried Turkey](recipes/cajun-fried-turkey.md)
+- [Chick-fil-A-Style Mac & Cheese (Roux Version)](recipes/chick-fil-a-style-mac-and-cheese-roux.md)
 - [Chick-fil-A-Style Mac & Cheese](recipes/chick-fil-a-style-mac-and-cheese.md)
 - [Easy Nacho Cheese Dip](recipes/easy-nacho-cheese-dip.md)
 - [Empanadas Dulces](recipes/empanadas-dulces.md)
